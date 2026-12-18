@@ -1,0 +1,95 @@
+1> Hardware -> Kernel -> Shell -> Applications
+
+2> There are different types of shell :- bash, sh, ksh, tsh, fish, zsh
+
+3> command to check shell in your Linux system :- echo $0
+
+4> command to check os in your system :- cat/etc/os-release
+
+5> command to check supported shells in your system :- cat/etc/shells
+
+6> bang :- !
+
+7> sh is file extension which is optional to provide but one should always use it as good practice
+
+8> executing script :- bash script_file_name.sh OR ./full_path_of_file/script_file_name.sh 
+
+9> single line comment :- # comment in one line
+
+10> multi line comment :- 
+<< comment
+multi 
+line 
+paragraph
+comment
+
+11> variables :-
+variable_name = value
+
+12> variable to hold output of command :- variable_name = $(HOSTNAME)
+
+13> readonly variable :- readonly variable_name=value
+
+14> update array :- old_array+=(value1 value2 ... value_n)
+
+15> array
+
+16> string
+
+17> taking input from user
+
+18> arithmetic operations  done by following :-
+<i> using let command ->
+let expression <-> eg :- let a++
+let variable_name=expression <-> eg:- a=5*10
+
+<ii> using (()) ->
+((a++))
+((a=5*10))
+
+19> conditional statements :-
+<i> if-else condition -> 
+if [[ condition ]]
+then
+    statements
+else
+    statements
+fi
+
+NOTE --> here for conditions we can use [[]] or []
+
+<ii> if-elif condition ->
+if [[ condition ]]
+then 
+    statements 
+elif [[ condition ]]
+then 
+    statements
+else 
+    statements 
+fi
+
+<iii> case condition -> 
+read variable_name
+case $variable_name in 
+        variable_name) statements;;
+        variable_name) statements;;
+        variable_name) statements;;
+        *)echo "please provide correct variable name"
+esac
+
+20> logical operators -> && , ||, !
+
+NOTE --> 
+<i> use == for string
+<ii> use -eq for numbers
+
+21> cond1 && cond2 || cond3
+<i> here if :-
+cond1 is true
+then cond2 will be executed
+
+<ii> here if :-
+cond1 is false
+then cond3 will be executed
+
