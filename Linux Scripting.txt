@@ -140,3 +140,59 @@ function_name(){
 <i> sleep -> to create delay between two executions Eg :- 1s or 1m
 <ii> exit -> to stop script execution at a point 
 <iii> exit status $? -> gives you status of previous command 
+
+28> important concepts ->
+<i> basename -> strip directory info and only gives filename 
+Eg :- basename "D:\DevOps Mastery\Coding Practice For DevOps\Linux Shell Scripting\Linux Scripting.txt"
+O/P :- Linux Scripting.txt
+
+<ii> dirname -> strip the filename and gives directory path
+Eg :- dirname "D:\DevOps Mastery\Coding Practice For DevOps\Linux Shell Scripting\Linux Scripting.txt"
+O/P :- D:\DevOps Mastery\Coding Practice For DevOps\Linux Shell Scripting
+
+<iii> realpath -> gives you full path for a file
+Eg :- realpath names.txt 
+O/P :- /d/DevOps Mastery/Coding Practice For DevOps/Linux Shell Scripting/names.txt
+
+29> Bash Variables ->
+<i> RANDOM :- A random integer between 0 and 32767 is generated
+Eg :- echo $RANDOM
+
+<ii> UID :- User ID of the user logged in
+Eg :- echo $UID
+
+30> switch to root user :- su -
+
+31> redirection in bash :- > or >>
+
+32> /dev/null ->
+if you don't want to print output of a command on terminal or write its output in a file, we can redirect the output to /dev/null
+Eg :- cd /root &> /dev/null
+
+33> log messages -> 
+1. if you want to maintain logging for your script, you can use logger in your script.
+2. you can find logs under :- /var/logs/messages 
+3. Eg :- logger "Hey Buddy"
+4. this needs admin / root access
+
+34> debugging scripts -> 
+1. to enable script at start of bash file we use "set -x"
+2. if we want to exit our script when command fail we use "set -e"
+
+35> running background script ->
+1. to run script in background, we use nohup command
+2. nohup bash name_of_file OR path_of_file &
+3. now after running command it generates a file "nohup.out" which contains output of script
+
+36> we can automate our script to run at a particular time by using at command :-
+1. type "at time date" in terminal then give full path of script in terminal which you want to execute at that time
+2. to see list of jobs scheduled use "atq" command in terminal
+3. logs of jobs which has been executed can be found in file "redirect.log" 
+4. to remove a scheduled job, we use "atrm job-id" command
+
+37> we can automate our script to run at a particular time again and again by using crontab :-
+1. website to decide cronjob's time -> crontab.guru
+2. type "crontab -e" and type following command ->
+Eg:- 16 03 * * * cd /home/sumit/myscripts && bash script.sh 
+3. logs of jobs which has been executed can be found in file "redirect.log" 
+4. to see list of all cronjobs -> crontab -l
