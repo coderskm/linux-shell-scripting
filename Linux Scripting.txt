@@ -93,3 +93,50 @@ then cond2 will be executed
 cond1 is false
 then cond3 will be executed
 
+22> loops :-
+<i> for loop ->
+Syntax :-
+for variable_name in range_of_values
+do 
+    statements 
+done
+
+<ii> while loop ->
+Syntax :-
+while [ condition ]
+do
+    statements 
+done
+
+<iii> until loop ->
+Syntax :-
+until [ condition ]
+do 
+    statements 
+done
+
+<iv> while loop can be used to read and print content from text and CSV files
+
+23> functions :-
+<i> type 1 ->
+Syntax :-
+function function_name {
+    statements
+}
+
+<ii> type 2 ->
+Syntax :-
+function_name(){
+    statements
+}
+
+24> arguments passing in functions -> $1, $2, $3, $#, $@, $*, $?
+
+25> shifting arguments -> when we pass multiple arguments, we can shift 
+
+26> break and continue statements
+
+27> important commands ->
+<i> sleep -> to create delay between two executions Eg :- 1s or 1m
+<ii> exit -> to stop script execution at a point 
+<iii> exit status $? -> gives you status of previous command 
